@@ -1,2 +1,2 @@
 **Welcome to the Hygieia wiki!**
- Doc Link for the scenaries: "Gitbook":https://app.gitbook.com/o/IrvoQKoe6oWzETXDCF9c/s/D8IracjDWfC242RfGTus/
+ Doc Link for the scenaries: "Gitbook":https://hygieiabot.gitbook.io/hygieia/
